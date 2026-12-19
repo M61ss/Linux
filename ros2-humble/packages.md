@@ -80,7 +80,7 @@ source install/local_setup.bash
 
 > [!NOTE] 
 >
-> It is an overlay because it lays on top of the underlay, which is ROS. As always ROS must be [sourced](ROS2%20-%20CLI.md#source-setup-files). 
+> It is an overlay because it lays on top of the underlay, which is ROS. As always ROS must be [sourced](cli.md#source-setup-files). 
 
 ### Test
 
@@ -171,9 +171,9 @@ It is important to focus on `<depend>` tags. They contain requirements to build 
 
 ### Build a package
 
-1. Before to build, add necessary dependencies use `rosdep` (details [here](./ROS2%20-%20Code.md#external-dependencies-rosdep)).
-2. Then, build using `colcon` (details [here](./ROS2%20-%20Code.md#build-with-colcon)).
+1. Before to build, add necessary dependencies use `rosdep` (details [here](#external-dependencies-rosdep)).
+2. Then, build using `colcon` (details [here](#build-with-colcon)).
 
 > [!IMPORTANT] source
 >
-> Remember to source the setup file of your installation folder ([overlay](./ROS2%20-%20Code.md#source-underlay-and-overlay)).
+> Remember to source the setup file of your installation folder ([overlay](#source-underlay-and-overlay)).

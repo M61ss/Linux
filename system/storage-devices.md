@@ -30,7 +30,7 @@ The simplest way to list devices and their partitions is to run:
 cat /proc/partitions
 ```
 
-Learn more about `proc` [here](Kernel/Drivers/proc%20drivers.md).
+Learn more about `proc` [here](kernel/Drivers/proc-drivers.md).
 
 ## `fdisk`
 
